@@ -28,6 +28,33 @@ const nextConfig: NextConfig = {
         port: '',
         pathname: '/**',
       },
+<<<<<<< HEAD
+=======
+      {
+        protocol: 'https',
+        hostname: 'static.wonderhfl.com',
+        port: '',
+        pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'ik.imagekit.io',
+        port: '',
+        pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'prosperity-finanace-gender.vercel.app',
+        port: '',
+        pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'www.manbafinance.com',
+        port: '',
+        pathname: '/**',
+      }
+>>>>>>> 55d02f63253c8aa8406a40c3667761a6c18851aa
     ],
   },
 };

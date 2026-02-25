@@ -9,11 +9,14 @@ export default {
   ],
   theme: {
     extend: {
+<<<<<<< HEAD
       fontFamily: {
         body: ['Inter', 'sans-serif'],
         headline: ['Inter', 'sans-serif'],
         code: ['JetBrains Mono', 'monospace'],
       },
+=======
+>>>>>>> 55d02f63253c8aa8406a40c3667761a6c18851aa
       colors: {
         background: 'hsl(var(--background))',
         foreground: 'hsl(var(--foreground))',
@@ -88,6 +91,7 @@ export default {
             height: '0',
           },
         },
+<<<<<<< HEAD
         'fade-in': {
           from: { opacity: '0', transform: 'translateY(10px)' },
           to: { opacity: '1', transform: 'translateY(0)' },
@@ -96,10 +100,13 @@ export default {
           '0%, 100%': { opacity: '1' },
           '50%': { opacity: '0.7' },
         }
+=======
+>>>>>>> 55d02f63253c8aa8406a40c3667761a6c18851aa
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
+<<<<<<< HEAD
         'fade-in': 'fade-in 0.4s ease-out forwards',
         'pulse-subtle': 'pulse-subtle 2s infinite ease-in-out',
       },
@@ -107,3 +114,10 @@ export default {
   },
   plugins: [require('tailwindcss-animate')],
 } satisfies Config;
+=======
+      },
+    },
+  },
+  plugins: [require('tailwindcss-animate'), require('@tailwindcss/typography')],
+} satisfies Config;
+>>>>>>> 55d02f63253c8aa8406a40c3667761a6c18851aa
